@@ -1,0 +1,15 @@
+
+[
+    {
+        "relation": [
+            "delegate_permission/common.handle_all_urls"
+        ],
+        "target": {
+            "namespace": "android_app",
+            "package_name": "br.com.corrigeedu.app",
+            "sha256_cert_fingerprints": [
+                "45:1C:D6:CB:6E:16:78:2F:3C:4B:2F:E2:50:F6:8B:75:BE:CC:B6:74:E5:93:BB:B9:20:9E:34:07:73:85:5F:F3"
+            ]
+        }
+    }
+]
